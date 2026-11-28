@@ -1,0 +1,6 @@
+{
+  "name": "ماتش بالس — عارض ومحرر البرومبت",
+  "description": "تطبيق ماتش بالس (MatchPulse) لمتابعة مباريات كرة القدم والنتائج المباشرة والتحليلات والمفضلة بواجهة عربية مستقبلية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
